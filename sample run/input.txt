@@ -1,0 +1,14 @@
+int a;
+int b;
+int c;
+int d;
+
+a = 10;
+b = 20;
+
+c = a+b;
+d = b-a;
+
+if(c == 30){
+ a = b;
+}
